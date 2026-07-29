@@ -1,0 +1,9 @@
+data/raw/
+# Processed CSVs are reproducible from data/raw/ plus the scripts, and some are
+# far over GitHub's 100MB file limit (review.csv is 4.4GB), so they stay out of git.
+data/processed/
+.env
+__pycache__/
+# AI build spec and agent persona, kept local (not part of the public portfolio)
+CLAUDE.md
+data_analyst.md
